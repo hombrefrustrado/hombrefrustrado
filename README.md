@@ -15,7 +15,7 @@ Passionate about quantitative finance, computer vision pipelines, and intelligen
 ---
 
 ### 🏆 Highlights & Awards
-- 🥇 **1st Place Winner** — *GSR & Cátedra FinTech Algorithmic Crypto Trading Hackathon (2026)*: Real-time BTC/ETH statistical arbitrage & backtesting framework in Python + Docker.
+- 🥇 **1st Place Winner** — *GSR & Cátedra FinTech Algorithmic Crypto Trading Hackathon (2026)*: Real-time BTC/ETH statistical arbitrage & backtesting framework in Python.
 - 🥉 **3rd Place Winner** — *Mercedes-Benz "We Code the Future" AI FinOps Challenge (2026)*: Enterprise LLM middleware with **NLP + Gower-distance KNN** autorouting (**~71% estimated cost savings**), **HTTP 402** budget enforcement, and **ARIMA(1,1,0)** spend forecasting.
 - 🎓 **Highest Honors (*Matrículas de Honor*):** Advanced Databases (Relational & Apache Cassandra), Systems Analysis & Design, and Automata Theory.
 
@@ -33,7 +33,7 @@ Passionate about quantitative finance, computer vision pipelines, and intelligen
 | Project | Focus | Tech Stack |
 | :--- | :--- | :--- |
 | **[AI FinOps LLM Middleware](https://github.com/hombrefrustrado/hackathon-mercedes)** | LLM autorouting (~71% savings), HTTP 402 budgets & ARIMA forecasting | Python, Flask, Gower-KNN, Docker |
-| **[Algorithmic Crypto Trading](https://github.com/hombrefrustrado/Hackathon-crypto-2026)** | 1st Place GSR Hackathon — BTC/ETH statistical arbitrage & backtesting | Python, Docker, Z-score modeling |
+| **[Algorithmic Crypto Trading](https://github.com/hombrefrustrado/Hackathon-crypto-2026)** | 1st Place GSR Hackathon — BTC/ETH statistical arbitrage & backtesting | Python, Z-score modeling |
 | **[S&P 500 Market Topology](https://github.com/hombrefrustrado/market-topology)** | Complex networks, Mantegna distance, Kruskal MST & Louvain clustering | Python, NetworkX, SciPy, Pandas |
 | **[Captcha Solver DL](https://github.com/hombrefrustrado/captcha-solver-DL)** | Synthetic dataset generation & multi-character YOLOv8 detection (99% val) | Python, PyTorch, YOLOv8, OpenCV |
 | **[Huffman File Compressor](https://github.com/hombrefrustrado/huffman-file-compressor)** | Lossless compression/decompression engine using Huffman prefix trees | Java, Bitwise I/O, Data Structures |
